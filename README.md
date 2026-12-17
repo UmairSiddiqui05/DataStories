@@ -1,4 +1,4 @@
-# Data Visualization Portfolio
+# DataStories: A Data Visualization Portfolio
 
 A collection of data stories built in Tableau and Python. Each one starts with a question, uses a chart chosen for the data type, and puts the takeaway in the title.
 
@@ -10,7 +10,7 @@ A collection of data stories built in Tableau and Python. Each one starts with a
 | [Broadway Grosses](#broadway-grosses) | What drives a show's weekly gross? | Tableau |
 | [Face Analysis Algorithm Audit](#face-analysis-algorithm-audit) | Does a face-analysis algorithm perform worse for some groups? | Python, pandas, matplotlib |
 
-See also: **[nyc-street-safety-dashboards](https://github.com/UmairSiddiqui05/nyc-street-safety-dashboards)**, a full Tableau story on NYC traffic safety, speed cameras and congestion pricing.
+See also: **[SaferStreetsNYC](https://github.com/UmairSiddiqui05/SaferStreetsNYC)**, a full Tableau story on NYC traffic safety, speed cameras and congestion pricing.
 
 ---
 
